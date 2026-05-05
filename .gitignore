@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Poetry
+.venv/
+poetry.lock
+
+# tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# env
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Docker artifacts (opcjonalnie)
+*.log
